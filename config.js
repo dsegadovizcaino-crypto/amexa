@@ -27,7 +27,7 @@ window.AMEXA = {
   tallyFormId: '',
 
   // Dirección del sistema de correos automáticos (Google Apps Script). Ver CORREOS_AUTOMATICOS.txt
-  reservasUrl: '',
+  reservasUrl: 'https://script.google.com/macros/s/AKfycbyJ875hxHNO13lv9Za5xfLBd9u27eBeEJA7MVSSkqtx12qKjNYK91wG_KudY7IlvCVL/exec',
 
   gaId: 'G-R160BBB3MZ',
 
