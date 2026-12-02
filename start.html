@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reserve your place · Amexa</title>
-<meta name="description" content="Reserve your place with Amexa. Free AI or expert MDR diagnosis, SaMD packages and monthly or annual plans, starting in January 2027.">
+<meta name="description" content="Reserve your place with Amexa and choose your start week. Free AI or expert MDR diagnosis, SaMD packages and monthly or annual plans, from January 2027.">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,6 +72,12 @@ p{margin:0}
 .reserva-ok h3{font-family:var(--serif);font-weight:400;font-size:26px;margin:0 0 8px}
 .reserva-ok p{font-size:15px;margin-top:6px}
 .reserva-ok .codigo{font-size:16px}
+.casillas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin-top:2px;font-weight:400}
+.casillas label{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+.casillas label{font-weight:400;cursor:pointer}
+.campo .casillas input{width:auto;padding:0;margin-top:4px;flex:none;accent-color:var(--azul)}
+.oferta-opc{display:block;margin-top:3px;font-size:13px;font-weight:600;color:var(--azul)}
+.aviso.oferta{display:block;background:#E6F3FA}
 .b-linea{background:#fff;color:var(--tinta);border:1px solid var(--linea)}
 .pie{padding:32px 0 56px;font-size:13.5px;color:var(--suave);text-align:center}
 .pie a{color:var(--tinta)}
@@ -94,7 +100,8 @@ p{margin:0}
 <main class="env">
   <div class="cabecera">
     <h1>Reserve your place.</h1>
-    <p>We start the first diagnoses, packages and plans in January 2027. Reserve your place now in one minute: it is free and does not commit you to anything. We will contact you in January to start.</p>
+    <p>Reserve your place in one minute and choose the week you want to start, in January or February 2027. Reserving is free and does not commit you to anything. On your start date you receive an email with everything you need to begin.</p>
+    <div class="aviso oferta" data-oferta><strong>Launch offer:</strong> reserve before 31 December 2026 and lock <strong>20% off</strong> any paid service. You pay nothing until your start date.</div>
     <div class="aviso" id="pagado" role="status"><strong>Payment received. Thank you.</strong> Now upload your documents so we can start. You will also receive a receipt from Stripe by email.</div>
   </div>
 
@@ -103,10 +110,10 @@ p{margin:0}
     <h2 id="p1">What do you need?</h2>
     <div class="opciones" role="radiogroup" aria-labelledby="p1">
       <label class="opcion"><input type="radio" name="servicio" value="diagnosis"><div><strong>Free MDR diagnosis</strong><span>Class, requirements and gaps. Free, no commitment. Automated AI analysis.</span></div></label>
-      <label class="opcion"><input type="radio" name="servicio" value="diagnosis-expert"><div><strong>Expert MDR diagnosis</strong><span>The same diagnosis, reviewed by our regulatory professional. €249, credited if you then hire a SaMD package. You pay in January.</span></div></label>
-      <label class="opcion"><input type="radio" name="servicio" value="package-class-i"><div><strong>Class I SaMD package</strong><span>Technical file. From €3,600, excluding VAT.</span></div></label>
-      <label class="opcion"><input type="radio" name="servicio" value="package-class-iia"><div><strong>Class IIa SaMD package</strong><span>Technical file. From €6,900, excluding VAT.</span></div></label>
-      <label class="opcion"><input type="radio" name="servicio" value="plan"><div><strong>Monthly or annual plan</strong><span>Essential, Growth or Audit Ready.</span></div></label>
+      <label class="opcion"><input type="radio" name="servicio" value="diagnosis-expert"><div><strong>Expert MDR diagnosis</strong><span>The same diagnosis, reviewed by our regulatory professional. €249, credited if you then hire a SaMD package. You pay on your start date.</span><span class="oferta-opc" data-oferta>Launch offer: €199</span></div></label>
+      <label class="opcion"><input type="radio" name="servicio" value="package-class-i"><div><strong>Class I SaMD package</strong><span>Technical file. From €3,600, excluding VAT.</span><span class="oferta-opc" data-oferta>Launch offer: from €2,880</span></div></label>
+      <label class="opcion"><input type="radio" name="servicio" value="package-class-iia"><div><strong>Class IIa SaMD package</strong><span>Technical file. From €6,900, excluding VAT.</span><span class="oferta-opc" data-oferta>Launch offer: from €5,520</span></div></label>
+      <label class="opcion"><input type="radio" name="servicio" value="plan"><div><strong>Monthly or annual plan</strong><span>Essential, Growth or Audit Ready.</span><span class="oferta-opc" data-oferta>Launch offer: 20% off the first 3 months or the first year</span></div></label>
     </div>
   </section>
 
@@ -115,8 +122,9 @@ p{margin:0}
     <h2 id="p2">Before you reserve</h2>
     <ul class="terminos">
       <li><svg><use href="#check"/></svg>Reserving is free and does not commit you to buy anything.</li>
-      <li><svg><use href="#check"/></svg>We contact you in January 2027 to start, in the order reservations arrive.</li>
-      <li><svg><use href="#check"/></svg>You only send documents when we start, after accepting our confidentiality terms.</li>
+      <li><svg><use href="#check"/></svg>You choose your start week. Paid services are only charged when you decide to start.</li>
+      <li><svg><use href="#check"/></svg>On your start date you receive an email with the next steps: accept our confidentiality terms, pay (paid services) and upload your documents through a secure link.</li>
+      <li><svg><use href="#check"/></svg>Please do not send documents yet. We only receive them after you accept our confidentiality terms.</li>
       <li><svg><use href="#check"/></svg>We use your details only to contact you about Amexa.</li>
     </ul>
     <label class="acepto"><input type="checkbox" id="acepto"><span>I accept the <a href="legal.html#privacy" target="_blank" rel="noopener">privacy policy</a>.</span></label>
@@ -125,7 +133,7 @@ p{margin:0}
   <section class="paso" aria-labelledby="p3">
     <div class="num">Step 3</div>
     <h2 id="p3">Leave your details</h2>
-    <p class="ayuda">Your name, company, email and a couple of lines about what your software does. No documents needed yet.</p>
+    <p class="ayuda">Your details, your start week and what your software is for. Tick the documentation you already have, so we can prepare your start. No documents needed yet.</p>
     <div class="bloqueado" id="bloqueado">Choose what you need and accept the privacy policy to see the reservation form.</div>
     <div class="zona-form" id="zona-form" hidden></div>
   </section>
@@ -185,6 +193,46 @@ p{margin:0}
     return 'AMX-' + String(d.getFullYear()).slice(2) + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '-' + r;
   };
 
+  const FIN_OFERTA = Date.parse('2027-01-01T00:00:00+01:00');
+  const hayOferta = () => Date.now() < FIN_OFERTA;
+  if (!hayOferta()) document.querySelectorAll('[data-oferta]').forEach((e) => e.remove());
+  const SEMANAS = ['2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08'];
+  const nombreSemana = (iso) => {
+    const fecha = new Date(iso + 'T12:00:00Z');
+    return 'Week of Monday ' + fecha.toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
+  };
+  const DOCUMENTOS = [
+    'Product description and intended purpose',
+    'Instructions for use',
+    'Software architecture and lifecycle (IEC 62304)',
+    'Risk management (ISO 14971)',
+    'Verification and validation tests',
+    'Clinical evaluation or clinical data',
+    'Usability (IEC 62366)',
+    'Cybersecurity and data protection',
+    'Quality management system (ISO 13485)',
+    'None of these yet'
+  ];
+  const casillas = (etiqueta, nombre, valores) => {
+    const g = document.createElement('fieldset');
+    g.className = 'campo ancho';
+    g.style.border = '0'; g.style.padding = '0'; g.style.margin = '0';
+    const t = document.createElement('legend');
+    t.textContent = etiqueta + ' (optional)';
+    t.style.padding = '0'; t.style.marginBottom = '6px';
+    const caja = document.createElement('div');
+    caja.className = 'casillas';
+    valores.forEach((v) => {
+      const l = document.createElement('label');
+      const c = document.createElement('input');
+      c.type = 'checkbox'; c.name = nombre; c.value = v;
+      l.append(c, document.createTextNode(v));
+      caja.appendChild(l);
+    });
+    g.append(t, caja);
+    return g;
+  };
+
   const campo = (etiqueta, nombre, tipo, opciones) => {
     const l = document.createElement('label');
     l.className = 'campo' + (opciones.ancho ? ' ancho' : '');
@@ -194,7 +242,13 @@ p{margin:0}
     if (tipo === 'textarea') { c = document.createElement('textarea'); c.rows = 3; }
     else if (tipo === 'select') {
       c = document.createElement('select');
-      opciones.valores.forEach((v, i) => { const o = document.createElement('option'); o.value = i === 0 ? '' : v; o.textContent = v; c.appendChild(o); });
+      opciones.valores.forEach((v, i) => {
+        const o = document.createElement('option');
+        const [valor, texto] = Array.isArray(v) ? v : [i === 0 && !opciones.sinVacio ? '' : v, v];
+        o.value = valor; o.textContent = texto;
+        if (opciones.elegido && valor === opciones.elegido) o.selected = true;
+        c.appendChild(o);
+      });
     } else { c = document.createElement('input'); c.type = tipo; }
     c.name = nombre;
     if (opciones.req) c.required = true;
@@ -219,8 +273,11 @@ p{margin:0}
       campo('Your role', 'cargo', 'text', {auto: 'organization-title', max: 120}),
       campo('Company website', 'web', 'text', {auto: 'url', max: 200}),
       campo('Device class, if known', 'clase', 'select', {valores: ['Choose…', 'Class I', 'Class IIa', 'Not sure yet']}),
-      campo('What does your software do?', 'software', 'textarea', {req: true, ancho: true, max: 1500}),
-      campo('How did you hear about Amexa?', 'origen', 'select', {ancho: true, valores: ['Choose…', 'LinkedIn', 'Google', 'Someone recommended you', 'Other']})
+      campo('When do you want to start?', 'inicio', 'select', {req: true, valores: [['', 'Choose a week…']].concat(SEMANAS.filter((w) => Date.parse(w + 'T09:00:00+01:00') > Date.now()).map((w) => [w, nombreSemana(w)]))}),
+      campo('What is your software for? Its intended purpose, in one or two sentences', 'software', 'textarea', {req: true, ancho: true, max: 1500}),
+      casillas('What documentation do you already have?', 'docs', DOCUMENTOS),
+      campo('Language for our emails', 'idioma', 'select', {sinVacio: true, elegido: (navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en', valores: [['en', 'English'], ['es', 'Español']]}),
+      campo('How did you hear about Amexa?', 'origen', 'select', {valores: ['Choose…', 'LinkedIn', 'Google', 'Someone recommended you', 'Other']})
     );
     const trampa = document.createElement('input');
     trampa.type = 'text'; trampa.name = '_honey'; trampa.tabIndex = -1; trampa.autocomplete = 'off';
@@ -237,14 +294,17 @@ p{margin:0}
     pieForm.append(enviar, estado);
     const nota = document.createElement('p');
     nota.className = 'nota-form';
-    nota.textContent = 'Free and without commitment. You will receive a confirmation by email.';
+    nota.textContent = 'Free and without commitment. You will receive a confirmation by email, a reminder 3 days before your start date and, on that day, an email with the next steps.';
     f.append(rejilla, trampa, pieForm, nota);
 
     f.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       if (!f.reportValidity()) return;
-      const d = Object.fromEntries(new FormData(f).entries());
+      const fd = new FormData(f);
+      const d = Object.fromEntries(fd.entries());
+      const docs = fd.getAll('docs');
       if (d._honey) return;
+      const oferta = hayOferta() && servicio !== 'diagnosis';
       const codigo = nuevoCodigo();
       const fecha = new Date().toLocaleString('es-ES', {timeZone: 'Europe/Madrid', dateStyle: 'medium', timeStyle: 'short'});
       const datos = {
@@ -255,8 +315,12 @@ p{margin:0}
         'Empresa': d.empresa,
         'Cargo': d.cargo || '-',
         'Web': d.web || '-',
-        'Qué hace su software': d.software,
+        'Para qué sirve su software': d.software,
         'Clase del dispositivo': d.clase || 'No lo indica',
+        'Semana de inicio': nombreSemana(d.inicio),
+        'Documentación que ya tienen': docs.length ? docs.join(' · ') : 'No lo indica',
+        'Idioma de los correos': d.idioma === 'es' ? 'Español' : 'Inglés',
+        'Oferta de lanzamiento (20 %)': oferta ? 'Sí' : 'No',
         'Cómo nos conoció': d.origen || 'No lo indica',
         'Privacidad': 'Aceptada',
         'Fecha (hora de España)': fecha,
@@ -270,8 +334,8 @@ p{margin:0}
           + 'Service: ' + servNombre + '\n\n'
           + 'What happens next:\n'
           + '1. Your place is saved, in the order your reservation arrived.\n'
-          + '2. In January 2027 we will contact you to start and send you our confidentiality terms.\n'
-          + '3. You only share documents after accepting those terms. Nothing is needed from you before then.\n\n'
+          + '2. On your start date (' + nombreSemana(d.inicio) + ') you will receive an email with the next steps.\n'
+          + '3. You only share documents after accepting our confidentiality terms. Nothing is needed from you before then.\n\n'
           + 'Reserving is free and does not commit you to buy anything. If you have any questions, write to ' + correo + '.\n\n'
           + 'Best regards,\nDaniel Segado\nAmexa · MDR documentation for medical software'
       };
@@ -293,29 +357,44 @@ p{margin:0}
           url = 'https://formsubmit.co/ajax/' + encodeURIComponent(cfg.formsubmitId || correo);
           envio = datos;
         }
-        const r = await fetch(url, {
+        const aScript = cfg.reservasUrl ? fetch(cfg.reservasUrl, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {'Content-Type': 'text/plain;charset=utf-8'},
+          body: JSON.stringify({
+            codigo, servicio, servicioNombre: servNombre, nombre: d.nombre, email: d.email, empresa: d.empresa,
+            cargo: d.cargo || '', web: d.web || '', software: d.software, clase: d.clase || '', docs,
+            inicio: d.inicio, idioma: d.idioma === 'es' ? 'es' : 'en', origen: d.origen || '', _honey: d._honey || ''
+          })
+        }).then(() => true, () => false) : Promise.resolve(false);
+        const aCorreo = fetch(url, {
           method: 'POST',
           signal: ctrl.signal,
           headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
           body: JSON.stringify(envio)
+        }).then(async (r) => {
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'error');
+          return true;
         });
+        const [rScript, rCorreo] = await Promise.allSettled([aScript, aCorreo]);
         clearTimeout(reloj);
-        const j = await r.json().catch(() => ({}));
-        if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'error');
+        const scriptOk = rScript.status === 'fulfilled' && rScript.value === true;
+        if (rCorreo.status === 'rejected' && !scriptOk) throw rCorreo.reason;
         const ok = document.createElement('div');
         ok.className = 'reserva-ok';
         const h = document.createElement('h3');
         h.textContent = 'Your place is reserved.';
         const p1 = document.createElement('p');
-        p1.textContent = 'Thank you, ' + d.nombre + '. We have saved your reservation for: ' + servNombre + '.';
+        p1.textContent = 'Thank you, ' + d.nombre + '. We have saved your reservation for: ' + servNombre + ', starting the ' + nombreSemana(d.inicio).replace('Week of', 'week of') + '.' + (oferta ? ' Your 20% launch discount is locked.' : '');
         const p2 = document.createElement('p');
         p2.className = 'codigo';
         p2.append('Your reservation code: ');
         const b = document.createElement('strong'); b.textContent = codigo; p2.appendChild(b);
         const p3 = document.createElement('p');
-        p3.textContent = usaWeb3
-          ? 'Please keep this code. We will also confirm your reservation by email at ' + d.email + ' within 24 hours, and contact you in January 2027 to start.'
-          : 'We have sent a confirmation to ' + d.email + '. We will contact you in January 2027 to start.';
+        p3.textContent = cfg.reservasUrl
+          ? 'You will receive a confirmation at ' + d.email + ' in a few minutes (check your spam folder too). Three days before your start date we will send you a reminder, and on that day an email with the next steps.'
+          : 'Please keep this code. We will confirm your reservation by email at ' + d.email + ' within 24 hours.';
         ok.append(h, p1, p2, p3);
         f.replaceWith(ok);
         if (window.amexaEvento) window.amexaEvento('generate_lead', {service: servNombre});
