@@ -375,6 +375,17 @@ p{margin:0}
 .pasos-compra div::before{counter-increment:paso;content:"0" counter(paso);font:600 13px/1 var(--sans);color:var(--azul)}
 .pasos-compra strong{display:block;font:400 22px/1.2 var(--serif);margin-top:10px}
 .pasos-compra p{color:var(--suave);font-size:14.5px;margin-top:8px}
+.planp .porque{margin:8px 0 0;font:italic 400 17px/1.35 var(--serif);color:var(--suave)}
+.planp.destacado .porque{color:#B9D3DB}
+.planp .regalo{margin-top:14px;padding:10px 12px;border-radius:8px;background:#E6F3FA;border:1px solid #BFE0F1;font-size:13.5px;line-height:1.4;color:var(--tinta)}
+.planp .regalo b{display:block;font-size:12px;letter-spacing:.03em;color:var(--azul);margin-bottom:2px}
+.planp.destacado .regalo{background:rgba(108,196,238,.12);border-color:rgba(108,196,238,.35);color:#fff}
+.planp.destacado .regalo b{color:#6CC4EE}
+.todos-planes{margin-top:20px;border:1px solid var(--linea);border-radius:12px;padding:22px 24px;background:var(--papel-2)}
+.todos-planes h3{font:600 16px/1.3 var(--sans);margin:0}
+.todos-planes ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 20px;font-size:14.5px}
+.todos-planes li{display:flex;gap:9px}
+.todos-planes li svg{flex:none;width:16px;height:16px;color:var(--azul);margin-top:3px}
 .letra-pequena{margin-top:28px;text-align:center;font-size:13.5px;color:var(--suave)}
 .oferta-lanzamiento{max-width:640px;padding:12px 18px;border-radius:10px;background:#E6F3FA;border:1px solid #BFE0F1;font-size:15px;text-align:center}
 .oferta-plan{margin-top:10px;font-size:13px;font-weight:600;color:var(--azul)}
@@ -461,7 +472,7 @@ p{margin:0}
             <a class="boton b-negro" href="start.html?service=diagnosis">Reserve your free trial <svg class="flecha"><use href="#flecha"/></svg></a>
             <a class="boton b-borde" href="#pricing">See pricing</a>
           </div>
-          <small>Reserve your slot online, no call needed. Free, no-commitment AI diagnoses start in January 2027.</small>
+          <small>Find out for free whether your software is a medical device and which class it is. Reserve online, no call needed. Free diagnoses start in January 2027.</small>
         </div>
       </div>
 
@@ -716,7 +727,7 @@ p{margin:0}
             <button type="button" data-modo-btn="experto" aria-pressed="false">Expert · €249</button>
           </div>
           <div class="ver-ia">
-            <p>Our AI analyses your documentation for free and with no commitment, so you can judge the quality before you pay anything.</p>
+            <p>Find out for free whether your software is a medical device, which risk class it falls into and what is missing. No commitment, so you can judge the quality before you pay anything.</p>
             <ul>
               <li><svg><use href="#check"/></svg>Qualification and risk class, from I to III</li>
               <li><svg><use href="#check"/></svg>All 23 MDR safety requirements, checked point by point</li>
@@ -748,6 +759,7 @@ p{margin:0}
             <li><svg><use href="#check"/></svg>Annex II and III documentation</li>
             <li><svg><use href="#check"/></svg>GSPR checklist with evidence</li>
             <li><svg><use href="#check"/></svg>Editable Word and Excel files</li>
+            <li><svg><use href="#check"/></svg>Included or discounted in our 12-month plans</li>
           </ul>
           <div class="pie-serv">From €3,600 · final quote after we review your documents<span class="oferta-serv" data-oferta>From €2,880 if you reserve before 31 December</span></div>
           <a class="enlace-serv" href="start.html?service=package-class-i">Reserve your package <svg><use href="#flecha"/></svg></a>
@@ -760,6 +772,7 @@ p{margin:0}
             <li><svg><use href="#check"/></svg>Everything in the Class I package</li>
             <li><svg><use href="#check"/></svg>Rule 11 classification rationale</li>
             <li><svg><use href="#check"/></svg>Gap plan for notified body review</li>
+            <li><svg><use href="#check"/></svg>Included or at 50% off in our 12-month plans</li>
           </ul>
           <div class="pie-serv">From €6,900 · final quote after we review your documents<span class="oferta-serv" data-oferta>From €5,520 if you reserve before 31 December</span></div>
           <a class="enlace-serv" href="start.html?service=package-class-iia">Reserve your package <svg><use href="#flecha"/></svg></a>
@@ -767,13 +780,13 @@ p{margin:0}
         <article class="serv susc sube">
           <div class="tipo">Subscription</div>
           <h3>Monthly or annual plan</h3>
-          <p>Ongoing regulatory support while your product grows. Hire us monthly or save with an annual plan.</p>
+          <p>Amexa becomes your regulatory team while your product grows. Hire us monthly, or for 12 months and get your technical file included or discounted.</p>
           <ul>
             <li><svg><use href="#check"/></svg>Review of every new version or feature</li>
             <li><svg><use href="#check"/></svg>Technical file kept up to date</li>
-            <li><svg><use href="#check"/></svg>Gap tracking until they are closed</li>
+            <li><svg><use href="#check"/></svg>Technical file included or discounted with 12 months</li>
           </ul>
-          <div class="pie-serv">From €490 a month<span class="oferta-serv" data-oferta>20% off your first 3 months if you reserve before 31 December</span></div>
+          <div class="pie-serv">From €490 a month<span class="oferta-serv" data-oferta>20% off your plan for the first 3 months if you reserve before 31 December</span></div>
           <a class="enlace-serv" href="#pricing">See the plans <svg><use href="#flecha"/></svg></a>
         </article>
       </div>
@@ -788,8 +801,8 @@ p{margin:0}
     <div class="env">
       <div class="intro sube precios-cab">
         <span class="etiqueta">Pricing</span>
-        <h2>Plans that keep your file up to date.</h2>
-        <p style="margin-top:0">Your software changes every month. Your technical file has to change with it. Reserve your plan today and choose your start week in January or February 2027. No call needed.</p>
+        <h2>Your regulatory team, without hiring one.</h2>
+        <p style="margin-top:0">A startup rarely has a full-time regulatory person, but the MDR keeps asking for something every month. With a plan, Amexa becomes your regulatory department: we know your product, keep your file up to date and adapt to what you need each month. Reserve today and choose your start week in January or February 2027. No call needed.</p>
         <div class="oferta-lanzamiento" data-oferta><strong>Launch offer:</strong> reserve before 31 December 2026 and get <strong>20% off</strong> any paid service. You pay nothing until your start date.</div>
         <div class="periodo" role="group" aria-label="Billing period">
           <button type="button" data-periodo="monthly" aria-pressed="true">Monthly</button>
@@ -798,15 +811,17 @@ p{margin:0}
       </div>
       <div class="planes">
         <article class="planp sube">
-          <div class="para">For Class I software or early-stage teams</div>
+          <div class="para">For Class I software or teams still building their product</div>
           <h3>Essential</h3>
+          <p class="porque">“We have no one who knows the MDR and we don't know what is missing.”</p>
           <div class="precio"><b data-mensual="€490" data-anual="€4,900">€490</b><span data-mensual="per month" data-anual="per year">per month</span></div>
           <div class="equiv" data-mensual="Billed monthly · cancel anytime" data-anual="€408 a month, billed yearly"></div>
-          <div class="oferta-plan" data-oferta>20% off your first 3 months, or your first year, if you reserve before 31 December</div>
+          <div class="oferta-plan" data-oferta>20% off your plan for the first 3 months, or your first year, if you reserve before 31 December</div>
           <a class="boton b-negro" data-plan="essential" href="start.html?service=plan-essential-monthly">Reserve Essential</a>
+          <div class="regalo"><b>With a 12-month plan</b>30% off any technical file package</div>
           <ul>
             <li><svg><use href="#check"/></svg>Review of 1 new version or change a month</li>
-            <li><svg><use href="#check"/></svg>Gap tracking until each gap is closed</li>
+            <li><svg><use href="#check"/></svg>Prioritised gap list, tracked until each gap is closed</li>
             <li><svg><use href="#check"/></svg>Updated requirements matrix every month</li>
             <li><svg><use href="#check"/></svg>Answers by email within 3 working days</li>
           </ul>
@@ -814,42 +829,62 @@ p{margin:0}
         </article>
         <article class="planp destacado sube">
           <span class="sello-plan">Built for Class IIa</span>
-          <div class="para">For teams that already have their technical file</div>
+          <div class="para">For Class IIa teams that keep shipping new versions</div>
           <h3>Growth</h3>
+          <p class="porque">“Our product changes every month and our file falls behind.”</p>
           <div class="precio"><b data-mensual="€990" data-anual="€9,900">€990</b><span data-mensual="per month" data-anual="per year">per month</span></div>
           <div class="equiv" data-mensual="Billed monthly · cancel anytime" data-anual="€825 a month, billed yearly"></div>
-          <div class="oferta-plan" data-oferta>20% off your first 3 months, or your first year, if you reserve before 31 December</div>
+          <div class="oferta-plan" data-oferta>20% off your plan for the first 3 months, or your first year, if you reserve before 31 December</div>
           <a class="boton b-azul" data-plan="growth" href="start.html?service=plan-growth-monthly">Reserve Growth</a>
+          <div class="regalo"><b>With a 12-month plan</b>Class I file package included, or Class IIa at 50% off</div>
           <ul>
+            <li><svg><use href="#check"/></svg>Everything in Essential</li>
             <li><svg><use href="#check"/></svg>Review of up to 3 versions or changes a month</li>
             <li><svg><use href="#check"/></svg>Technical file kept up to date</li>
-            <li><svg><use href="#check"/></svg>Gap tracking and updated matrix</li>
-            <li><svg><use href="#check"/></svg>One 30-minute call a month</li>
+            <li><svg><use href="#check"/></svg>Regulatory status document for investors and hospitals, updated every quarter</li>
+            <li><svg><use href="#check"/></svg>One call a month, whenever you need it</li>
+            <li><svg><use href="#check"/></svg>Quarterly review, by call or by email</li>
+            <li><svg><use href="#check"/></svg>Answers by email within 2 working days</li>
           </ul>
           <div class="horas">About 4 hours of expert review a month</div>
         </article>
         <article class="planp sube">
-          <div class="para">For Class IIa teams heading to the notified body</div>
+          <div class="para">For Class IIa teams heading to the notified body or already on the market</div>
           <h3>Audit Ready</h3>
+          <p class="porque">“We can't afford to lose months with the notified body.”</p>
           <div class="precio"><b data-mensual="€1,900" data-anual="€19,000">€1,900</b><span data-mensual="per month" data-anual="per year">per month</span></div>
           <div class="equiv" data-mensual="Billed monthly · cancel anytime" data-anual="€1,583 a month, billed yearly"></div>
-          <div class="oferta-plan" data-oferta>20% off your first 3 months, or your first year, if you reserve before 31 December</div>
+          <div class="oferta-plan" data-oferta>20% off your plan for the first 3 months, or your first year, if you reserve before 31 December</div>
           <a class="boton b-negro" data-plan="audit" href="start.html?service=plan-audit-monthly">Reserve Audit Ready</a>
+          <div class="regalo"><b>With a 12-month plan</b>Class I or Class IIa file package included</div>
           <ul>
             <li><svg><use href="#check"/></svg>Everything in Growth</li>
+            <li><svg><use href="#check"/></svg>Help choosing your notified body: fees and timelines compared</li>
             <li><svg><use href="#check"/></svg>Preparation for the notified body review</li>
             <li><svg><use href="#check"/></svg>Help answering the auditor's questions</li>
-            <li><svg><use href="#check"/></svg>Post-market surveillance documents</li>
+            <li><svg><use href="#check"/></svg>Monthly post-market surveillance report</li>
+            <li><svg><use href="#check"/></svg>One MDR training session a year for your team</li>
+            <li><svg><use href="#check"/></svg>Answers by email within 1 working day</li>
           </ul>
           <div class="horas">About 8 hours of expert review a month</div>
         </article>
+      </div>
+      <div class="todos-planes sube">
+        <h3>Included in every plan</h3>
+        <ul>
+            <li><svg><use href="#check"/></svg>A fixed contact who knows your product</li>
+            <li><svg><use href="#check"/></svg>Alerts when new guidance or a rule change affects you</li>
+            <li><svg><use href="#check"/></svg>Your risk class re-checked whenever your product changes</li>
+            <li><svg><use href="#check"/></svg>A free diagnosis for every new product you launch</li>
+            <li><svg><use href="#check"/></svg>A discount on AI automations for your quality system</li>
+        </ul>
       </div>
       <div class="pasos-compra sube">
         <div><strong>Reserve your place</strong><p>Leave your details online in one minute. Reserving is free and does not commit you to anything.</p></div>
         <div><strong>Choose your start date</strong><p>Pick a week in January or February 2027. That day you receive an email with everything you need to start: accept our confidentiality terms, pay (paid services) and upload your files.</p></div>
         <div><strong>Receive your result</strong><p>Amexa does the heavy reading. In our paid services, our regulatory professional reviews every result before it reaches you.</p></div>
       </div>
-      <p class="letra-pequena sube">Prices exclude VAT. Monthly plans can be cancelled at any time and end with the month already paid. Annual plans are paid upfront for 12 months. <a href="legal.html#terms">Full terms</a></p>
+      <p class="letra-pequena sube">Prices exclude VAT. Monthly plans can be cancelled at any time and end with the month already paid. A 12-month plan is an annual plan, or a monthly plan with a 12-month commitment; if you end it early, you pay the value of the file package included, or of the discount you received, in proportion to the months left. Launch discounts apply to plan fees and to services bought on their own, not to file packages included or discounted in a plan. <a href="legal.html#terms">Full terms</a></p>
     </div>
   </section>
 
@@ -973,10 +1008,11 @@ p{margin:0}
       <div class="intro sube"><h2>Frequently asked questions</h2></div>
       <div class="faq">
         <details><summary>Is it just an AI draft?<span aria-hidden="true">+</span></summary><p>Not in our paid services. Amexa does the first pass and a regulatory affairs professional with more than 7 years of experience in the medical device industry reviews every result before you receive it. The free diagnosis is an automated AI analysis, so you can see how Amexa works before you pay anything. If you want it reviewed by our expert, choose the expert diagnosis (€249).</p></details>
-        <details><summary>Can you prepare the full technical file?<span aria-hidden="true">+</span></summary><p>Yes. Besides the diagnosis, we offer two SaMD packages that prepare the MDR technical file: one for Class I software and one for Class IIa software. We give you the price once we have seen your case. For Class IIb or III, write to us and we will tell you how we can help.</p></details>
-        <details><summary>Can I hire you monthly or annually?<span aria-hidden="true">+</span></summary><p>Yes. With a monthly or annual plan we review every new version or feature of your product, keep your technical file up to date and track your gaps until they are closed.</p></details>
+        <details><summary>Can you prepare the full technical file?<span aria-hidden="true">+</span></summary><p>Yes. Besides the diagnosis, we offer two SaMD packages that prepare the MDR technical file: one for Class I software and one for Class IIa software. You can buy them on their own, or get them included or discounted with a 12-month plan. We give you the price once we have seen your case. For Class IIb or III, write to us and we will tell you how we can help.</p></details>
+        <details><summary>Can I hire you monthly or annually?<span aria-hidden="true">+</span></summary><p>Yes. With a plan, Amexa works as your regulatory team: a fixed contact who knows your product, review of every new version, your technical file kept up to date, your gaps tracked until they are closed and alerts when the rules change. With a 12-month plan, your technical file package is included or discounted, depending on the plan.</p></details>
         <details><summary>Do I have to talk to someone before I start?<span aria-hidden="true">+</span></summary><p>No. You can reserve your place online now, and in January 2027 you pay and upload your documents yourself. SaMD packages start from €3,600 (Class I) and €6,900 (Class IIa); we confirm the final price once we have reviewed your documents. If you prefer a call, we are happy to have one.</p></details>
-        <details><summary>How do I pay?<span aria-hidden="true">+</span></summary><p>Reserving is free. You pay on the start date you choose, in January or February 2027. If you reserve before 31 December 2026, you keep a 20% launch discount. Monthly plans renew each month until you cancel. Annual plans are paid once for 12 months. Prices exclude VAT and you receive an invoice for every payment.</p></details>
+        <details><summary>How do I pay?<span aria-hidden="true">+</span></summary><p>Reserving is free. You pay on the start date you choose, in January or February 2027. If you reserve before 31 December 2026, you keep a 20% launch discount on your plan or on any service bought on its own. Monthly plans renew each month until you cancel. Annual plans are paid once for 12 months. Prices exclude VAT and you receive an invoice for every payment.</p></details>
+        <details><summary>What if I end a 12-month plan early?<span aria-hidden="true">+</span></summary><p>You can. You then pay the value of the file package included in your plan, or of the discount you received, in proportion to the months left. For example, if your plan included a €3,600 package and you end it after 4 months, you pay €2,400. If your plan did not include a file package, there is nothing extra to pay.</p></details>
         <details><summary>Is the trial really free?<span aria-hidden="true">+</span></summary><p>Yes. We offer free, no-commitment trials so you can see the quality of our work before you pay anything. The free trial is an automated AI analysis with a short call. If you want our regulatory professional to review it, choose the expert diagnosis for €249, credited if you then hire a SaMD package. Reserve yours now; the first diagnoses start in January 2027.</p></details>
         <details><summary>What if my software is not a medical device?<span aria-hidden="true">+</span></summary><p>That is useful too: you get the argument in writing under MDCG 2019-11, ready for when a hospital or an investor asks.</p></details>
         <details><summary>Which documents do I need?<span aria-hidden="true">+</span></summary><p>Whatever you already have: product description and intended purpose, architecture, specifications and tests, instructions for use and risk management. If something is missing, we will tell you.</p></details>
@@ -990,7 +1026,7 @@ p{margin:0}
     <div class="env">
       <div class="sube">
         <h2>Reserve your free trial.</h2>
-        <p>We are booking slots for the first diagnoses, free and with no commitment, from January 2027. Leave your details and we will save you one.</p>
+        <p>Find out for free whether your software is a medical device and which class it is. We are booking the first diagnoses, free and with no commitment, from January 2027. Leave your details and we will save you a slot.</p>
       </div>
       <div class="acciones sube">
         <a class="boton b-blanco" href="start.html?service=diagnosis">Reserve my slot <svg class="flecha"><use href="#flecha"/></svg></a>
