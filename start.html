@@ -113,7 +113,7 @@ p{margin:0}
       <label class="opcion"><input type="radio" name="servicio" value="diagnosis-expert"><div><strong>Expert MDR diagnosis</strong><span>The same diagnosis, reviewed by our regulatory professional. €249, credited if you then hire a SaMD package. You pay on your start date.</span><span class="oferta-opc" data-oferta>Launch offer: €199</span></div></label>
       <label class="opcion"><input type="radio" name="servicio" value="package-class-i"><div><strong>Class I SaMD package</strong><span>Technical file. From €3,600, excluding VAT.</span><span class="oferta-opc" data-oferta>Launch offer: from €2,880</span></div></label>
       <label class="opcion"><input type="radio" name="servicio" value="package-class-iia"><div><strong>Class IIa SaMD package</strong><span>Technical file. From €6,900, excluding VAT.</span><span class="oferta-opc" data-oferta>Launch offer: from €5,520</span></div></label>
-      <label class="opcion"><input type="radio" name="servicio" value="plan"><div><strong>Monthly or annual plan</strong><span>Essential, Growth or Audit Ready. With 12 months, your technical file is included or discounted.</span><span class="oferta-opc" data-oferta>Launch offer: 20% off the first 3 months or the first year</span></div></label>
+      <label class="opcion"><input type="radio" name="servicio" value="plan"><div><strong>Monthly or annual plan</strong><span>Essential, Growth or Audit Ready. With expert review or AI only. With 12 months and expert review, your technical file is included or discounted.</span><span class="oferta-opc" data-oferta>Launch offer: 20% off the first 3 months or the first year</span></div></label>
     </div>
   </section>
 
@@ -161,10 +161,10 @@ p{margin:0}
   const marcado = radios.find((r) => r.value === inicial);
   if (marcado) marcado.checked = true;
   if (pedido.startsWith('plan-')) {
-    const [, plan, periodo] = pedido.split('-');
+    const [, plan, periodo, tipo] = pedido.split('-');
     const nombres = {essential: 'Essential', growth: 'Growth', audit: 'Audit Ready'};
     const info = document.querySelector('input[value="plan"]').closest('label').querySelector('span');
-    if (nombres[plan]) info.textContent = nombres[plan] + ' plan, ' + (periodo === 'annual' ? 'annual' : 'monthly') + '.';
+    if (nombres[plan]) info.textContent = nombres[plan] + ' plan, ' + (periodo === 'annual' ? 'annual' : 'monthly') + (tipo === 'ai' ? ', AI only' : ', with expert review') + '.';
   }
 
   const nombreServicio = (servicio) => {
@@ -176,9 +176,9 @@ p{margin:0}
       'plan': 'Monthly or annual plan'
     };
     if (servicio.startsWith('plan-')) {
-      const [, pl, pe] = servicio.split('-');
+      const [, pl, pe, ti] = servicio.split('-');
       const np = {essential: 'Essential', growth: 'Growth', audit: 'Audit Ready'};
-      return (np[pl] || pl) + ' plan, ' + (pe === 'annual' ? 'annual' : 'monthly');
+      return (np[pl] || pl) + ' plan, ' + (pe === 'annual' ? 'annual' : 'monthly') + (ti === 'ai' ? ', AI only' : ', with expert review');
     }
     return nombres[servicio] || servicio;
   };
