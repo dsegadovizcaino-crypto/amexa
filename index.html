@@ -296,6 +296,11 @@ p{margin:0}
 .serv.susc li svg{color:#6CC4EE}
 .serv.susc .pie-serv{color:#fff}
 .serv [hidden]{display:none!important}
+.serv.estrategia{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr .85fr;gap:28px;align-items:start;border-left:4px solid var(--azul)}
+.serv.estrategia ul{margin-top:0;padding-top:0;border-top:0}
+.serv.estrategia .cierre-est{display:flex;flex-direction:column;height:100%}
+.serv.estrategia .cierre-est .pie-serv{margin-top:0;padding-top:0}
+@media (max-width:1020px){.serv.estrategia{grid-template-columns:1fr}.serv.estrategia ul{border-top:1px solid var(--linea);padding-top:16px}}
 .modo-diag{display:flex;padding:3px;border:1px solid #B9DDEF;border-radius:9px;background:rgba(255,255,255,.55);margin-top:12px}
 .modo-diag button{flex:1;font:600 12.5px/1 var(--sans);border:0;background:transparent;color:var(--suave);padding:9px 6px;border-radius:6px;cursor:pointer;white-space:nowrap}
 .modo-diag button[aria-pressed="true"]{background:#fff;color:var(--tinta);box-shadow:0 1px 3px rgba(8,60,72,.15)}
@@ -791,6 +796,24 @@ p{margin:0}
           </ul>
           <div class="pie-serv">From €490 a month<span class="oferta-serv" data-oferta>20% off your plan for the first 3 months if you reserve before 31 December</span></div>
           <a class="enlace-serv" href="#pricing">See the plans <svg><use href="#flecha"/></svg></a>
+        </article>
+        <article class="serv estrategia sube">
+          <div>
+            <div class="tipo">Regulatory strategy</div>
+            <h3>Regulatory strategy report</h3>
+            <p>For products with open questions before the technical file: a dependency on third-party hardware or data, a borderline intended purpose or more than one possible route to CE marking. We settle the key decisions first, so you don't pay for documents you would have to redo.</p>
+          </div>
+          <ul>
+            <li><svg><use href="#check"/></svg>Intended purpose and qualification as a medical device</li>
+            <li><svg><use href="#check"/></svg>Risk class with a written Rule 11 rationale</li>
+            <li><svg><use href="#check"/></svg>Your regulatory route, and what you need from suppliers or partners</li>
+            <li><svg><use href="#check"/></svg>Prioritised action plan and a review call</li>
+          </ul>
+          <div class="cierre-est">
+            <div class="pie-serv">From €1,500 · fixed price in your proposal<span class="oferta-serv" data-oferta>From €1,200 if you reserve before 31 December</span></div>
+            <p class="nota-ia">Reviewed by our regulatory professional. Taken into account in the price if you then hire a SaMD package. Price excludes VAT.</p>
+            <a class="enlace-serv" href="start.html?service=strategy-report">Request a strategy report <svg><use href="#flecha"/></svg></a>
+          </div>
         </article>
       </div>
       <p class="nota-serv sube">Every paid deliverable is reviewed by a regulatory affairs professional with more than 7 years of experience in the medical device industry.</p>
