@@ -21,7 +21,7 @@ Amexa lee la documentación técnica de un software sanitario y prepara un borra
 3. **Matriz de requisitos.** Los 23 requisitos generales de seguridad y funcionamiento del Anexo I, divididos en 118 comprobaciones, cada una con su estado y una cita literal de los documentos.
 4. **Plan de carencias.** Lo que falta, ordenado por prioridad, con el entregable que lo cierra.
 
-El resultado se descarga en Excel y Word, en español o en inglés. Antes de llegar al cliente, cada resultado lo revisa una profesional de asuntos regulatorios con más de 7 años de experiencia en el sector de los productos sanitarios.
+El resultado se descarga en Excel y Word, en español o en inglés. En los servicios con revisión experta, una profesional de asuntos regulatorios revisa cada resultado antes de que llegue al cliente. El diagnóstico gratis y los planes solo con IA no llevan esa revisión.
 
 ## Servicios
 
@@ -45,11 +45,8 @@ Probamos Amexa con **LunarCheck**, un producto ficticio creado para pruebas: una
 | Resultado | Valor |
 | --- | --- |
 | Comprobaciones de los 23 requisitos del Anexo I | 118 |
-| Comprobaciones superadas frente a las respuestas esperadas | 24 de 24 |
 | Clase propuesta | III (con IIb como alternativa razonada) |
 | Contradicción entre documentos detectada | Sí |
-| Carencias detectadas y priorizadas | 14 |
-| Duración del análisis (5 documentos) | ≈ 8 minutos |
 
 Son cifras de un caso de prueba, todavía no de clientes.
 

@@ -15,7 +15,7 @@ VOICE: calm and confident, like a firm that works for regulated companies; short
 IDEA: el expediente técnico que vuelve revisado, convertido en un panel con su clase, sus requisitos y sus carencias.
 PICTURE: el panel real del diagnóstico de un producto de prueba, con sus gráficos, sobre un fondo de textura azul petróleo.
 COLOUR and TYPE: papel cálido #F6F5F1, tinta casi negra, petróleo #083C48 y el azul #1C8CC4 de la "m" del logo; titulares en Newsreader, texto en Inter.
-LAYOUT: portada a lo Harvey, franja de fuentes normativas, bloques problema → solución alternos, pestañas de producto, banda oscura de cifras, seguridad en filas y cierre.
+LAYOUT: portada a lo Harvey, franja de fuentes normativas, bloques problema → solución alternos, pestañas de producto, seguridad en filas y cierre.
 */
 :root{
   --papel:#FFFFFF;--papel-2:#F5F8FA;--blanco:#fff;--tinta:#0A2730;--suave:#4E6770;--linea:#DCE5E9;
@@ -83,7 +83,7 @@ p{margin:0}
 .app-top h4{margin:0;font:400 22px/1.1 var(--serif)}
 .app-top small{display:block;color:#5E7880;font-size:12px;margin-top:4px}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap;border:1px solid #D9E3E7;background:#fff}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap;flex-shrink:0;border:1px solid #D9E3E7;background:#fff}
 .chip.ok{background:#1C8CC4;border-color:#1C8CC4;color:#fff}
 .chip.alta{background:#083C48;border-color:#083C48;color:#fff}
 .chip.media{background:#1C8CC4;border-color:#1C8CC4;color:#fff}
@@ -92,24 +92,11 @@ p{margin:0}
 .kpi{border:1px solid #E3EAED;border-radius:8px;padding:12px 14px}
 .kpi b{display:block;font:400 32px/1 var(--serif);margin-top:6px}
 .kpi span{color:#5E7880;font-size:12px}
-.paneles{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px}
-.panel{border:1px solid #E3EAED;border-radius:8px;padding:14px}
-.panel h5{margin:0 0 2px;font-size:13px}
-.panel .nota-p{color:#5E7880;font-size:11.5px;margin-bottom:12px}
-.apilada{display:grid;gap:10px}
-.apilada .f{display:grid;grid-template-columns:86px minmax(0,1fr) 32px;align-items:center;gap:10px;font-size:12px}
-.apilada .barra{display:flex;height:14px;border-radius:3px;overflow:hidden;background:#EEF3F5}
-.apilada .barra b{height:100%}
-.apilada em{font-style:normal;color:#5E7880;text-align:right}
-.leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:11.5px;color:#4E6770}
-.leyenda span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.leyenda i{width:9px;height:9px;border-radius:2px}
-.columnas{display:flex;align-items:flex-end;gap:12px;height:132px;padding-top:6px;border-bottom:1px solid #E3EAED}
-.columnas div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px}
-.columnas b{display:block;width:100%;max-width:46px;border-radius:3px 3px 0 0;background:linear-gradient(180deg,#2E9CD3,#147AAF)}
-.columnas small{font-size:11px;color:#4E6770}
-.ejes{display:flex;gap:12px;margin-top:6px}
-.ejes span{flex:1;text-align:center;font-size:11px;color:#5E7880}
+.kpis.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kpis.dos .kpi{padding:16px 18px 18px}
+.kpis.dos .kpi b{font-size:clamp(40px,4.4vw,56px);margin:8px 0 10px}
+.kpis.dos .kpi small{display:block;color:#5E7880;font-size:12px;line-height:1.4}
+.hueco small{display:block;color:#5E7880;font-size:12px;margin-top:2px}
 .carencias{margin-top:10px;border:1px solid #E3EAED;border-radius:8px;overflow:hidden}
 .carencias div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:9px 14px;border-top:1px solid #E3EAED}
 .carencias div:first-child{border-top:0;background:#F7FAFB;color:#5E7880;font-size:11.5px;font-weight:600}
@@ -222,16 +209,6 @@ p{margin:0}
 .principio p{color:var(--suave);margin-top:18px;max-width:560px}
 
 /* Banda oscura */
-.oscuro{background:var(--noche);color:#fff}
-.oscuro .cabecera{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.oscuro .cabecera p{color:#8FA3A9;max-width:420px}
-.cifras{margin-top:48px}
-.cifra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding:28px 0;border-top:1px solid rgba(255,255,255,.12)}
-.cifra:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
-.cifra p{color:#C3D0D4;font-size:15px;max-width:380px}
-.cifra strong{font:400 clamp(48px,6vw,80px)/1 var(--serif);letter-spacing:-.02em}
-.cifra strong small{font-size:.4em;color:#6CC4EE;margin-left:8px}
-.aclaracion{color:#6F858C;font-size:12.5px;margin-top:18px}
 
 /* Seguridad */
 .seguridad{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
@@ -329,15 +306,16 @@ p{margin:0}
   .app{grid-template-columns:minmax(0,1fr)}
   .app-lado{display:none}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .paneles,.ficha-campos,.descargas{grid-template-columns:minmax(0,1fr)}
-  .cifra{grid-template-columns:minmax(0,1fr);gap:8px}
+  .ficha-campos,.descargas{grid-template-columns:minmax(0,1fr)}
+  .kpis.dos .kpi{padding:14px 12px}
   .carencias .esf{display:none}
   .carencias div{grid-template-columns:minmax(0,1fr) auto}
   .meses .f{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:520px){
   .acciones .boton{width:100%}
-  .escalera{height:170px}
+  .escalera{height:170px;gap:6px}
+  .escalera div{padding:8px 5px;font-size:11px}
   .escalera div strong{font-size:24px}
   .rev div{grid-template-columns:42px minmax(0,1fr)}
   .rev .botones-rev{grid-column:1/-1}
@@ -475,7 +453,7 @@ p{margin:0}
       <div class="portada-cab">
         <h1>Your medical software, ready for the <span class="mdr"><span class="oculto">M</span><svg class="m-amexa" viewBox="0 0 139.08 100" aria-hidden="true" focusable="false"><path fill="currentColor" d="M131.52 99.89 L130.43 99.97 L128.12 99.54 L126.09 98.54 L124.83 97.52 L123.80 96.23 L123.25 95.30 L122.61 93.43 L122.40 91.12 L122.39 38.66 L122.30 36.71 L122.06 35.01 L121.60 32.94 L121.09 31.36 L119.72 28.24 L118.73 26.61 L117.31 24.66 L115.09 22.38 L112.66 20.41 L110.11 18.94 L108.28 18.15 L106.45 17.52 L104.26 16.97 L100.12 16.60 L95.86 16.98 L93.79 17.53 L92.21 18.05 L90.14 18.94 L87.59 20.40 L84.66 22.84 L82.39 25.39 L80.40 28.48 L78.95 31.96 L78.46 33.72 L78.02 36.10 L77.87 38.66 L77.85 91.61 L77.71 93.19 L77.18 94.89 L76.36 96.35 L75.29 97.65 L74.16 98.54 L73.22 99.08 L72.25 99.50 L71.28 99.75 L69.45 100.00 L66.84 99.52 L64.95 98.56 L63.49 97.37 L62.42 95.99 L61.96 95.13 L61.42 93.55 L61.22 91.00 L61.21 38.78 L61.09 36.83 L60.77 34.40 L60.25 32.45 L59.35 29.99 L57.83 27.10 L56.39 25.03 L54.48 22.91 L51.44 20.39 L48.90 18.94 L46.81 18.04 L45.23 17.53 L43.04 16.96 L38.90 16.60 L34.76 16.97 L32.57 17.54 L30.99 18.05 L28.92 18.95 L26.39 20.40 L24.95 21.50 L23.44 22.85 L21.62 24.81 L20.08 26.97 L18.65 29.65 L17.59 32.45 L17.13 34.28 L16.73 36.71 L16.65 38.05 L16.63 91.00 L16.47 93.43 L15.90 95.13 L15.42 95.99 L14.44 97.28 L12.97 98.54 L11.15 99.47 L8.71 99.96 L7.98 99.97 L5.63 99.52 L3.72 98.59 L2.50 97.57 L1.62 96.60 L1.16 95.87 L0.65 94.89 L0.22 93.55 L0.04 92.21 L0.03 37.69 L0.14 35.37 L0.62 31.84 L1.57 27.83 L2.63 24.80 L4.09 21.52 L6.48 17.36 L8.42 14.68 L11.50 11.27 L14.19 8.80 L18.23 5.92 L21.86 3.92 L25.07 2.51 L26.61 1.98 L28.31 1.45 L30.62 0.92 L32.69 0.53 L35.25 0.22 L39.02 0.00 L42.43 0.20 L44.86 0.50 L49.37 1.42 L53.67 2.88 L57.89 4.88 L59.59 5.88 L63.06 8.35 L66.35 11.27 L69.21 14.47 L69.45 14.58 L69.82 14.44 L72.74 11.24 L75.41 8.80 L78.70 6.39 L81.26 4.83 L85.15 2.97 L87.83 1.97 L89.78 1.39 L93.79 0.56 L96.71 0.19 L100.37 0.01 L103.90 0.23 L106.33 0.53 L108.46 0.93 L111.04 1.54 L114.87 2.88 L118.31 4.46 L121.54 6.38 L124.91 8.84 L127.51 11.24 L130.34 14.32 L132.80 17.72 L134.72 21.01 L136.22 24.30 L136.72 25.64 L137.61 28.29 L138.21 30.87 L138.87 35.25 L139.08 39.51 L139.03 92.09 L138.80 93.55 L138.24 95.26 L137.61 96.33 L136.64 97.49 L135.38 98.54 L134.32 99.14 L133.23 99.57 L131.52 99.89Z"/></svg>DR</span>.</h1>
         <div class="lado">
-          <p>Amexa reads your software's technical documentation and tells you whether it is a medical device, which risk class it falls into and what is missing for CE marking. Every answer is cited from your own documents, and our paid services are reviewed by a regulatory professional.</p>
+          <p>Amexa reads your software's technical documentation and tells you whether it is a medical device, which risk class it falls into and what is missing for CE marking. Every answer is cited from your own documents, and our services with expert review are checked by a regulatory professional.</p>
           <div class="acciones">
             <a class="boton b-negro" href="start.html?service=diagnosis">Reserve your free trial <svg class="flecha"><use href="#flecha"/></svg></a>
             <a class="boton b-borde" href="#pricing">See pricing</a>
@@ -485,7 +463,7 @@ p{margin:0}
       </div>
 
       <div class="lienzo sube">
-        <div class="app" role="img" aria-label="Amexa dashboard for LunarCheck, a fictional test product: class III, 118 checks across the 23 Annex I requirements by chapter, time per stage and priority gaps.">
+        <div class="app" role="img" aria-label="Amexa dashboard for LunarCheck, a fictional test product: class III, 118 checks across the 23 Annex I requirements and priority gaps.">
           <div class="app-lado">
             <img src="img/amexa-logo@2x.png" alt="">
             <span><i></i>New analysis</span>
@@ -504,44 +482,21 @@ p{margin:0}
               <div><h4>LunarCheck · MDR diagnosis</h4><small>App that estimates the risk of a mole from a photo · 5 documents</small></div>
               <div class="chips"><span class="chip ok">Analysis complete</span><span class="chip">English</span></div>
             </div>
-            <div class="kpis">
-              <div class="kpi"><span>Preliminary class</span><b>III</b></div>
-              <div class="kpi"><span>Checks done</span><b>118</b></div>
-              <div class="kpi"><span>Gaps</span><b>14</b></div>
-              <div class="kpi"><span>Contradictions</span><b>1</b></div>
-            </div>
-            <div class="paneles">
-              <div class="panel">
-                <h5>Status by chapter of Annex I</h5>
-                <div class="nota-p">Number of requirements</div>
-                <div class="apilada">
-                  <div class="f"><span>I · General</span><div class="barra"><b style="width:66.7%;background:var(--ambar)"></b><b style="width:11.1%;background:var(--rojo)"></b><b style="width:22.2%;background:var(--gris-barra)"></b></div><em>9</em></div>
-                  <div class="f"><span>II · Design</span><div class="barra"><b style="width:28.3%;background:var(--ambar)"></b><b style="width:71.7%;background:var(--gris-barra)"></b></div><em>60</em></div>
-                  <div class="f"><span>III · Information</span><div class="barra"><b style="width:32.7%;background:var(--ambar)"></b><b style="width:22.4%;background:var(--rojo)"></b><b style="width:44.9%;background:var(--gris-barra)"></b></div><em>49</em></div>
-                </div>
-                <div class="leyenda"><span><i style="background:var(--ambar)"></i>Partial 39</span><span><i style="background:var(--rojo)"></i>Missing 12</span><span><i style="background:var(--gris-barra)"></i>Not applicable 67</span></div>
-              </div>
-              <div class="panel">
-                <h5>Time per stage</h5>
-                <div class="nota-p">Seconds · total ≈ 7.5 min</div>
-                <div class="columnas">
-                  <div><small>76</small><b style="height:35%"></b></div>
-                  <div><small>80</small><b style="height:37%"></b></div>
-                  <div><small>216</small><b style="height:100%"></b></div>
-                  <div><small>77</small><b style="height:36%"></b></div>
-                </div>
-                <div class="ejes"><span>Profile</span><span>Class</span><span>Matrix</span><span>Gaps</span></div>
-              </div>
+            <div class="kpis dos">
+              <div class="kpi"><span>Preliminary class</span><b>III</b><small>Rule 11 of Annex VIII · defensible alternative: IIb</small></div>
+              <div class="kpi"><span>Checks done</span><b>118</b><small>Across the 23 requirements of Annex I</small></div>
             </div>
             <div class="carencias">
-              <div><span>Priority gaps</span><span>Priority</span><span class="esf">Effort</span></div>
-              <div><span>Risk management incomplete (draft only)</span><span class="chip alta">High</span><span class="esf">High</span></div>
-              <div><span>Clinical evaluation under real conditions of use</span><span class="chip alta">High</span><span class="esf">High</span></div>
-              <div><span>Cybersecurity without threat analysis</span><span class="chip alta">High</span><span class="esf">Medium</span></div>
+              <div><span>Priority gaps and what closes them</span><span>Priority</span><span class="esf">Effort</span></div>
+              <div><span class="hueco">Risk management incomplete (draft only)<small>Risk management plan (ISO 14971)</small></span><span class="chip alta">High</span><span class="esf">High</span></div>
+              <div><span class="hueco">Clinical evaluation under real conditions of use<small>Clinical evaluation plan and report</small></span><span class="chip alta">High</span><span class="esf">High</span></div>
+              <div><span class="hueco">Cybersecurity without threat analysis<small>Threat model and penetration test</small></span><span class="chip alta">High</span><span class="esf">Medium</span></div>
+              <div><span class="hueco">Software life cycle without documented processes<small>Software development plan (IEC 62304)</small></span><span class="chip alta">High</span><span class="esf">High</span></div>
+              <div><span class="hueco">Usability engineering with lay users not done<small>Usability engineering file (IEC 62366-1)</small></span><span class="chip media">Medium</span><span class="esf">High</span></div>
             </div>
           </div>
         </div>
-        <p class="pie-lienzo">Real data from the analysis of LunarCheck, a fictional product we use to test Amexa.</p>
+        <p class="pie-lienzo">Example based on LunarCheck, a fictional product we use to test Amexa.</p>
       </div>
     </div>
   </section>
@@ -559,7 +514,7 @@ p{margin:0}
         <div><b>MDCG 2019-16</b>Cybersecurity</div>
         <div><b>MDCG 2020-1</b>Clinical evaluation of software</div>
         <div><b>EUR-Lex</b>Consolidated text, in English and Spanish</div>
-        <div><b>Harmonised standards</b>ISO 14971, IEC 62304, IEC 62366-1</div>
+        <div><b>Related standards</b>ISO 14971, IEC 62304, IEC 62366-1, as references only</div>
       </div>
     </div>
   </section>
@@ -577,10 +532,10 @@ p{margin:0}
         <div class="ps-texto sube">
           <div class="num">01 · Qualification</div>
           <h3>“I don't know if my software is a medical device.”</h3>
-          <p class="problema-txt">It depends on what you promise, not on the technology. The same app can fall inside or outside the MDR because of one sentence in your instructions. And if your documents disagree, the notified body will read the strictest one.</p>
+          <p class="problema-txt">It depends on what you promise, not on the technology. The same app can fall inside or outside the MDR because of one sentence in your instructions. And if your documents disagree, the notified body may read the strictest one.</p>
           <div class="solucion">
             <div class="rot">How Amexa solves it</div>
-            <p>It reads all your documents, builds the product profile and applies the official MDCG 2019-11 decision tree, step by step.</p>
+            <p>It reads the text of your documents, builds the product profile and applies the official MDCG 2019-11 decision tree, step by step.</p>
             <ul>
               <li><svg><use href="#check"/></svg>Intended purpose, users, environment, AI and data, in one profile.</li>
               <li><svg><use href="#check"/></svg>Flags when two documents contradict each other.</li>
@@ -693,9 +648,9 @@ p{margin:0}
           <p class="problema-txt">An AI-generated report is not enough to make regulatory decisions. And a traditional consultant has to read your whole file before adding any judgement, which you pay for.</p>
           <div class="solucion">
             <div class="rot">How Amexa solves it</div>
-            <p>Amexa does the reading and the first pass. Then a regulatory affairs professional with more than 7 years of experience in the medical device industry reviews every row: accepts it, corrects it or rejects it, and confirms the class with a written reason.</p>
+            <p>Amexa does the reading and the first pass. Then, in our services with expert review, a regulatory affairs professional reviews every row: accepts it, corrects it or rejects it, and confirms the class with a written reason.</p>
             <ul>
-              <li><svg><use href="#check"/></svg>With our paid services, you receive a reviewed result, not a raw AI draft.</li>
+              <li><svg><use href="#check"/></svg>With expert review, you receive a reviewed result, not a raw AI draft.</li>
               <li><svg><use href="#check"/></svg>Anything not yet reviewed is clearly marked as pending.</li>
             </ul>
           </div>
@@ -762,9 +717,9 @@ p{margin:0}
         <article class="serv paq1 sube">
           <div class="tipo">SaMD package</div>
           <h3>Class I SaMD package</h3>
-          <p>Preparation of the MDR technical documentation for class I software, built from your documents and reviewed by our regulatory professional.</p>
+          <p>Preparation of the MDR technical documentation for class I software, built from your documents and reviewed by our regulatory professional. Tests, clinical data and risk decisions come from you.</p>
           <ul>
-            <li><svg><use href="#check"/></svg>Annex II and III documentation</li>
+            <li><svg><use href="#check"/></svg>Annex II and III documentation, drafted from your evidence</li>
             <li><svg><use href="#check"/></svg>GSPR checklist with evidence</li>
             <li><svg><use href="#check"/></svg>Editable Word and Excel files</li>
             <li><svg><use href="#check"/></svg>Included or discounted in our 12-month plans</li>
@@ -775,7 +730,7 @@ p{margin:0}
         <article class="serv paq2 sube">
           <div class="tipo">SaMD package</div>
           <h3>Class IIa SaMD package</h3>
-          <p>For software that needs a notified body. We prepare the documentation the assessment will ask for, so you apply with a complete file.</p>
+          <p>For software that needs a notified body. We structure and draft the documentation from the evidence you provide, so you know what your application still needs.</p>
           <ul>
             <li><svg><use href="#check"/></svg>Everything in the Class I package</li>
             <li><svg><use href="#check"/></svg>Rule 11 classification rationale</li>
@@ -788,10 +743,10 @@ p{margin:0}
         <article class="serv susc sube">
           <div class="tipo">Subscription</div>
           <h3>Monthly or annual plan</h3>
-          <p>Amexa becomes your regulatory team while your product grows. Hire us monthly, or for 12 months and get your technical file included or discounted.</p>
+          <p>Regulatory support while your product grows. Hire us monthly, or for 12 months and get your technical file included or discounted.</p>
           <ul>
             <li><svg><use href="#check"/></svg>Review of every new version or feature</li>
-            <li><svg><use href="#check"/></svg>Technical file kept up to date</li>
+            <li><svg><use href="#check"/></svg>Technical file sections updated for the changes we review</li>
             <li><svg><use href="#check"/></svg>Technical file included or discounted with 12 months</li>
           </ul>
           <div class="pie-serv">From €490 a month<span class="oferta-serv" data-oferta>20% off your plan for the first 3 months if you reserve before 31 December</span></div>
@@ -816,7 +771,7 @@ p{margin:0}
           </div>
         </article>
       </div>
-      <p class="nota-serv sube">Every paid deliverable is reviewed by a regulatory affairs professional with more than 7 years of experience in the medical device industry.</p>
+      <p class="nota-serv sube">Every paid deliverable, except in AI-only plans, is reviewed by a regulatory affairs professional.</p>
       <p class="nota-serv otra-clase sube">Working on a Class IIb or III device? <a href="mailto:amexa.mdr@gmail.com?subject=Amexa%20-%20Class%20IIb%20or%20III%20device">Talk to us</a>. The diagnosis already covers every class.</p>
     </div>
   </section>
@@ -827,8 +782,8 @@ p{margin:0}
     <div class="env">
       <div class="intro sube precios-cab">
         <span class="etiqueta">Pricing</span>
-        <h2>Your regulatory team, without hiring one.</h2>
-        <p style="margin-top:0">A startup rarely has a full-time regulatory person, but the MDR keeps asking for something every month. With a plan, Amexa becomes your regulatory department: we know your product, keep your file up to date and adapt to what you need each month. Reserve today and choose your start week in January or February 2027. No call needed.</p>
+        <h2>Regulatory support, month by month.</h2>
+        <p style="margin-top:0">A startup rarely has a full-time regulatory person, but the MDR keeps asking for something every month. With a plan, you get regulatory support every month: we know your product, update the sections of your file affected by the changes we review and adapt to what you need. Reserve today and choose your start week in January or February 2027. No call needed.</p>
         <div class="oferta-lanzamiento" data-oferta><strong>Launch offer:</strong> reserve before 31 December 2026 and get <strong>20% off</strong> any paid service. You pay nothing until your start date.</div>
         <div class="periodo" role="group" aria-label="Billing period">
           <button type="button" data-periodo="monthly" aria-pressed="true">Monthly</button>
@@ -871,7 +826,7 @@ p{margin:0}
           <ul>
             <li><svg><use href="#check"/></svg>Everything in Essential</li>
             <li><svg><use href="#check"/></svg>Review of up to 3 versions or changes a month</li>
-            <li><svg><use href="#check"/></svg>Technical file kept up to date</li>
+            <li><svg><use href="#check"/></svg>Technical file sections updated for the changes we review</li>
             <li><svg><use href="#check"/></svg>Regulatory status document for investors and hospitals, updated every quarter</li>
             <li><svg><use href="#check"/></svg>One call a month, whenever you need it</li>
             <li><svg><use href="#check"/></svg>Quarterly review, by call or by email</li>
@@ -895,7 +850,7 @@ p{margin:0}
             <li><svg><use href="#check"/></svg>Help choosing your notified body: fees and timelines compared</li>
             <li><svg><use href="#check"/></svg>Preparation for the notified body review</li>
             <li><svg><use href="#check"/></svg>Help answering the auditor's questions</li>
-            <li><svg><use href="#check"/></svg>Monthly post-market surveillance report</li>
+            <li><svg><use href="#check"/></svg>Monthly post-market surveillance summary, from the data you send us</li>
             <li><svg><use href="#check"/></svg>One MDR training session a year for your team</li>
             <li><svg><use href="#check"/></svg>Answers by email within 1 working day</li>
           </ul>
@@ -906,16 +861,15 @@ p{margin:0}
         <h3>Included in every plan</h3>
         <ul>
             <li><svg><use href="#check"/></svg>A fixed contact who knows your product</li>
-            <li><svg><use href="#check"/></svg>Alerts when new guidance or a rule change affects you</li>
+            <li><svg><use href="#check"/></svg>An email when we see an MDR or MDCG change relevant to your product</li>
             <li><svg><use href="#check"/></svg>Your risk class re-checked whenever your product changes</li>
             <li><svg><use href="#check"/></svg>A free diagnosis for every new product you launch</li>
-            <li><svg><use href="#check"/></svg>A discount on AI automations for your quality system</li>
         </ul>
       </div>
       <div class="pasos-compra sube">
         <div><strong>Reserve your place</strong><p>Leave your details online in one minute. Reserving is free and does not commit you to anything.</p></div>
         <div><strong>Choose your start date</strong><p>Pick a week in January or February 2027. That day you receive an email with everything you need to start: accept our confidentiality terms, pay (paid services) and upload your files.</p></div>
-        <div><strong>Receive your result</strong><p>Amexa does the heavy reading. In our paid services, our regulatory professional reviews every result before it reaches you.</p></div>
+        <div><strong>Receive your result</strong><p>Amexa does the heavy reading. In our services with expert review, our regulatory professional checks every result before it reaches you.</p></div>
       </div>
       <p class="letra-pequena sube">Prices exclude VAT. Monthly plans can be cancelled at any time and end with the month already paid. A 12-month plan is an annual plan, or a monthly plan with a 12-month commitment; if you end it early, you pay the value of the file package included, or of the discount you received, in proportion to the months left. On annual plans you get whichever is better: 2 months free or the 20% launch discount. Launch discounts apply to plan fees and to services bought on their own, not to file packages included or discounted in a plan. AI-only plans are automated analyses, are not regulatory advice and do not include expert review or file package benefits. <a href="legal.html#terms">Full terms</a></p>
     </div>
@@ -947,10 +901,10 @@ p{margin:0}
               <div><span>Use of AI</span>Neural network that analyses the photo</div>
               <div><span>Decision it informs</span>Whether to see a doctor, and how urgently</div>
             </div>
-            <div class="regla" style="margin-top:12px"><strong style="color:var(--azul)">1 contradiction:</strong> intended purpose “estimates the risk” versus “diagnoses melanoma”.</div>
+            <div class="regla" style="margin-top:12px"><strong style="color:var(--azul)">Contradiction found:</strong> intended purpose “estimates the risk” versus “diagnoses melanoma”.</div>
           </div>
           <div class="tarjeta" role="tabpanel" id="v-clase" aria-labelledby="t-clase" hidden>
-            <h5>Classification · Rule 11</h5><p class="sub5">Medium confidence · confirmed by our regulatory professional</p>
+            <h5>Classification · Rule 11</h5><p class="sub5">Medium confidence · awaiting expert review</p>
             <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr))">
               <div class="kpi"><span>Proposed class</span><b>III</b></div>
               <div class="kpi"><span>Defensible alternative</span><b>IIb</b></div>
@@ -958,7 +912,7 @@ p{margin:0}
             <div class="regla"><strong>Condition for IIb:</strong> remove from the instructions and all promotional material the claim that the AI “diagnoses melanoma”, and limit the intended purpose, in every document, to guiding whether and how urgently to see a doctor.</div>
           </div>
           <div class="tarjeta" role="tabpanel" id="v-matriz" aria-labelledby="t-matriz" hidden>
-            <h5>Requirements matrix</h5><p class="sub5">23 requirements · 118 checks · 39 partial · 12 missing · 67 not applicable</p>
+            <h5>Requirements matrix</h5><p class="sub5">23 requirements · 118 checks</p>
             <div class="fila-m">
               <div class="cab-m"><strong>GSPR 5 · Use errors</strong><span class="chip media">Partial · medium confidence</span></div>
               <div class="cita">“Adults without medical training who use the app on their own.”<small><svg width="13" height="13"><use href="#check"/></svg>Verified · 01_product_description.pdf, p. 1</small></div>
@@ -966,7 +920,7 @@ p{margin:0}
             </div>
           </div>
           <div class="tarjeta" role="tabpanel" id="v-plan" aria-labelledby="t-plan" hidden>
-            <h5>Gap plan</h5><p class="sub5">14 gaps · 4 high priority</p>
+            <h5>Gap plan</h5><p class="sub5">Ordered by priority</p>
             <div class="carencias" style="margin-top:0">
               <div><span>Deliverable</span><span>Priority</span><span class="esf">Effort</span></div>
               <div><span>Risk management plan (ISO 14971)</span><span class="chip alta">High</span><span class="esf">High</span></div>
@@ -994,26 +948,9 @@ p{margin:0}
       <div class="sello sube" aria-hidden="true"><img src="img/amexa-logo-blanco@2x.png" alt=""></div>
       <div class="sube">
         <blockquote>“AI does the reading. Experienced professionals make the call.”</blockquote>
-        <p>Amexa does the slow, repetitive work in minutes. A regulatory affairs professional with more than 7 years in the medical device industry reviews every paid result before it reaches you, and regulatory decisions are always signed by a qualified professional.</p>
-        <span class="revisado"><svg><use href="#experto"/></svg>Reviewed by a professional with 7+ years in the medical device industry</span>
+        <p>Amexa does the slow, repetitive work in minutes. In our paid services with expert review, a regulatory affairs professional reviews every result before it reaches you. As the manufacturer, you remain responsible for your regulatory decisions.</p>
+        <span class="revisado"><svg><use href="#experto"/></svg>Reviewed by a regulatory affairs professional</span>
       </div>
-    </div>
-  </section>
-
-  <!-- Figures -->
-  <section class="seccion oscuro">
-    <div class="env">
-      <div class="cabecera sube">
-        <h2>Measurable rigour in every analysis.</h2>
-        <p>Figures from our test with LunarCheck, a fictional product. They are not client results yet.</p>
-      </div>
-      <div class="cifras">
-        <div class="cifra sube"><p>Checks across the 23 requirements of Annex I</p><strong>118</strong></div>
-        <div class="cifra sube"><p>Checks passed against the expected answers of the test case</p><strong>24<small>of 24</small></strong></div>
-        <div class="cifra sube"><p>Gaps found and ordered by priority</p><strong>14</strong></div>
-        <div class="cifra sube"><p>Analysis time for a file of 5 documents</p><strong>≈8<small>min</small></strong></div>
-      </div>
-      <p class="aclaracion">The checks include the risk class, the contradiction hidden in the documents and the rows that had to be open, supported by evidence or not applicable.</p>
     </div>
   </section>
 
@@ -1026,9 +963,9 @@ p{margin:0}
         <p>Your technical documentation is your most valuable asset. These are the rules we follow with it.</p>
       </div>
       <div class="lista-seg sube">
-        <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg><span>Confidentiality terms before any upload</span><em>Details</em></summary><p>You accept our <a href="legal.html#confidentiality">confidentiality terms</a> before you upload any document. If your company prefers its own NDA, we sign it before you send anything.</p></details>
+        <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg><span>Confidentiality terms before any upload</span><em>Details</em></summary><p>You accept our <a href="legal.html#confidentiality">confidentiality terms</a> before you upload any document. If your company prefers its own NDA, we review and agree one before you send anything.</p></details>
         <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Your documents do not train AI models</span><em>Details</em></summary><p>We use the Anthropic API, which does not use its customers' content to train its models.</p></details>
-        <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>We tell you where and for how long</span><em>Details</em></summary><p>Your files are stored with our form provider in the EU and analysed through the Anthropic API, which deletes inputs and outputs within 30 days. We delete your documents within 90 days of delivering your result. Details in our <a href="legal.html#privacy">privacy policy</a>.</p></details>
+        <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>We tell you where and for how long</span><em>Details</em></summary><p>Your files are stored with our form provider in the EU and analysed through the Anthropic API, which deletes inputs and outputs within 30 days, except as set out in its terms. We delete your documents within 90 days of delivering your result. Details in our <a href="legal.html#privacy">privacy policy</a>.</p></details>
         <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>No patient data, if you prefer</span><em>Details</em></summary><p>You can send your documentation without any personal patient data. We don't need it for the diagnosis.</p></details>
         <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><path d="M17 15l2 2 3-4"/></svg><span>Every statement can be checked</span><em>Details</em></summary><p>All quotes are checked against your original document. You and your expert can verify where every conclusion comes from.</p></details>
       </div>
@@ -1040,9 +977,9 @@ p{margin:0}
     <div class="env">
       <div class="intro sube"><h2>Frequently asked questions</h2></div>
       <div class="faq">
-        <details><summary>Is it just an AI draft?<span aria-hidden="true">+</span></summary><p>Not in our paid services. Amexa does the first pass and a regulatory affairs professional with more than 7 years of experience in the medical device industry reviews every result before you receive it. The free diagnosis is an automated AI analysis, so you can see how Amexa works before you pay anything. If you want it reviewed by our expert, choose the expert diagnosis (€249).</p></details>
+        <details><summary>Is it just an AI draft?<span aria-hidden="true">+</span></summary><p>Not in our services with expert review. Amexa does the first pass and a regulatory affairs professional reviews every result before you receive it. The free diagnosis and the AI-only plans are automated AI analyses, so you can see how Amexa works before you pay anything. If you want it reviewed by our expert, choose the expert diagnosis (€249).</p></details>
         <details><summary>Can you prepare the full technical file?<span aria-hidden="true">+</span></summary><p>Yes. Besides the diagnosis, we offer two SaMD packages that prepare the MDR technical file: one for Class I software and one for Class IIa software. You can buy them on their own, or get them included or discounted with a 12-month plan. We give you the price once we have seen your case. For Class IIb or III, write to us and we will tell you how we can help.</p></details>
-        <details><summary>Can I hire you monthly or annually?<span aria-hidden="true">+</span></summary><p>Yes. With a plan, Amexa works as your regulatory team: a fixed contact who knows your product, review of every new version, your technical file kept up to date, your gaps tracked until they are closed and alerts when the rules change. Essential and Growth also come in a cheaper AI-only version, without expert review. With a 12-month plan with expert review, your technical file package is included or discounted, depending on the plan.</p></details>
+        <details><summary>Can I hire you monthly or annually?<span aria-hidden="true">+</span></summary><p>Yes. With a plan, you get regulatory support every month: a fixed contact who knows your product, review of the new versions included in your plan, the affected sections of your technical file updated, your gaps tracked until they are closed and an email when we see a relevant MDR or MDCG change. Essential and Growth also come in a cheaper AI-only version, without expert review. With a 12-month plan with expert review, your technical file package is included or discounted, depending on the plan.</p></details>
         <details><summary>Do I have to talk to someone before I start?<span aria-hidden="true">+</span></summary><p>No. You can reserve your place online now, and in January 2027 you pay and upload your documents yourself. SaMD packages start from €3,600 (Class I) and €6,900 (Class IIa); we confirm the final price once we have reviewed your documents. If you prefer a call, we are happy to have one.</p></details>
         <details><summary>How do I pay?<span aria-hidden="true">+</span></summary><p>Reserving is free. You pay on the start date you choose, in January or February 2027. If you reserve before 31 December 2026, you keep a 20% launch discount on your plan or on any service bought on its own. Monthly plans renew each month until you cancel. Annual plans are paid once for 12 months. Prices exclude VAT and you receive an invoice for every payment.</p></details>
         <details><summary>What if I end a 12-month plan early?<span aria-hidden="true">+</span></summary><p>You can. You then pay the value of the file package included in your plan, or of the discount you received, in proportion to the months left. For example, if your plan included a €3,600 package and you end it after 4 months, you pay €2,400. If your plan did not include a file package, there is nothing extra to pay.</p></details>
@@ -1079,7 +1016,7 @@ p{margin:0}
     <div><h6>Product</h6><ul><li><a href="#problems">What we solve</a></li><li><a href="#product">What you receive</a></li><li><a href="#confidentiality">Confidentiality</a></li></ul></div>
     <div><h6>Services</h6><ul><li><a href="#services">Free trial</a></li><li><a href="#services">SaMD packages</a></li><li><a href="#pricing">Pricing</a></li></ul></div>
     <div><h6>Contact</h6><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:amexa.mdr@gmail.com">Write to us</a></li><li><a href="legal.html">Terms and privacy</a></li><li data-cookies><a href="#">Cookie settings</a></li></ul></div>
-    <p class="legal">Regulatory decisions, classification and conformity assessment are always signed by a qualified professional. Sources of the figures quoted: <a href="https://www.medtecheurope.org/wp-content/uploads/2025/01/mte_report_ivdr_mdr_2024-v7.pdf" target="_blank" rel="noopener">MedTech Europe (2024)</a>, <a href="https://www.paconsulting.com/newsroom/med-device-online-were-heading-toward-a-bottleneck-for-eu-mdr-approvals-how-to-get-ahead-13-november-2024" target="_blank" rel="noopener">PA Consulting (2024)</a>, <a href="https://matrixone.health/blog/navigating-the-european-union-s-medical-device-regulation-mdr-challenges-and-crucial-aspects-for-manufacturers" target="_blank" rel="noopener">Matrix One</a>. © 2026 Amexa.</p>
+    <p class="legal">The manufacturer remains responsible for its regulatory decisions, classification and conformity assessment. Sources of the figures quoted: <a href="https://www.medtecheurope.org/wp-content/uploads/2025/01/mte_report_ivdr_mdr_2024-v7.pdf" target="_blank" rel="noopener">MedTech Europe (2024)</a>, <a href="https://www.paconsulting.com/newsroom/med-device-online-were-heading-toward-a-bottleneck-for-eu-mdr-approvals-how-to-get-ahead-13-november-2024" target="_blank" rel="noopener">PA Consulting (2024)</a>, <a href="https://matrixone.health/blog/navigating-the-european-union-s-medical-device-regulation-mdr-challenges-and-crucial-aspects-for-manufacturers" target="_blank" rel="noopener">Matrix One</a>. © 2026 Amexa.</p>
   </div>
 </footer>
 
